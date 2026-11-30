@@ -1,0 +1,6 @@
+{
+  "name": "Metro Dumaguete College – CGMS",
+  "description": "College Grading Management System with Role-Based Access Control, Account Registration Approval, and Academic Portals for Metro Dumaguete College.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
